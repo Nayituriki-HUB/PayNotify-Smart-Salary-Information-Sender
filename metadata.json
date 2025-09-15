@@ -1,0 +1,5 @@
+{
+  "name": "PayNotify — Smart Salary Information Sender",
+  "description": "An application to help HR teams, accountants, and managers send out salary information like pay slips and payment confirmations to employees securely and on time.",
+  "requestFramePermissions": []
+}
